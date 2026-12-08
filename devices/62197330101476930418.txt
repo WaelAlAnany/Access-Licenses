@@ -1,0 +1,26 @@
+Uploaded: 2026-12-09 00:14:39 (client clock)
+Result: UNKNOWN
+CustID: 62197330101476930418
+CustName: 
+Phone: 
+Email: 
+Address: 
+ComputerName: DESKTOP-17TLB18
+UserName: Wael
+PublicIP: 102.41.21.236
+LicenseStatus: 
+StartDate: 
+ExpiryDate: 
+WarningDays: 0
+CreatedDate: 2026-12-09 00:14:39
+Notes: 
+LastVerified: 
+MotherBoardHash: 
+HardDiskHash: F35DB4B9F4C612FF
+BIOSHash: 
+CPUHash: 755DDA6BED4AF4B3
+SystemUUIDHash: C3620732190DDB91
+MACHash: CD0747CFC1A76DA9
+WindowsGUIDHash: 5060B5F147D08971
+WindowsVersion: Windows 10 Pro x64 ver 1909 build 18363
+OfficeVersion: Office O365ProPlusRetail x64 ver 16.0.18623.20156
